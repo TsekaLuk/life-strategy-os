@@ -4,14 +4,59 @@ export default defineConfig({
   title: "Life Strategy OS",
   description:
     "An open framework for personal strategy, agency, structural positioning, verifiable work, and iterative bets.",
+  base: "/life-strategy-os/",
   cleanUrls: true,
+  head: [
+    [
+      "script",
+      {},
+      `(() => {
+        const base = "/life-strategy-os";
+        const path = window.location.pathname;
+        if (path.startsWith(base + "/templates/") && path.endsWith(".md")) {
+          window.location.replace(path.slice(0, -3) + window.location.search + window.location.hash);
+        }
+      })();`,
+    ],
+    ["meta", { property: "og:title", content: "Life Strategy OS" }],
+    [
+      "meta",
+      {
+        property: "og:description",
+        content:
+          "An open framework for personal strategy, agency, structural positioning, verifiable work, and iterative bets.",
+      },
+    ],
+    [
+      "meta",
+      {
+        property: "og:image",
+        content: "https://tsekaluk.github.io/life-strategy-os/assets/hero-hacker-growth.png",
+      },
+    ],
+    ["meta", { name: "twitter:card", content: "summary_large_image" }],
+  ],
   themeConfig: {
     nav: [
       { text: "English", link: "/en/" },
       { text: "中文", link: "/zh-CN/00-manifesto" },
-      { text: "GitHub", link: "https://github.com/tseka-luk/life-strategy-os" },
+      { text: "Templates", link: "/templates/bet-log" },
+      { text: "GitHub", link: "https://github.com/TsekaLuk/life-strategy-os" },
     ],
     sidebar: {
+      "/templates/": [
+        {
+          text: "Templates",
+          items: [
+            { text: "Bet Log", link: "/templates/bet-log" },
+            { text: "Case Study Card", link: "/templates/case-study-card" },
+            { text: "Decision Journal", link: "/templates/decision-journal" },
+            { text: "Personal OKR", link: "/templates/personal-okr" },
+            { text: "Structural-Hole Map", link: "/templates/structural-hole-map" },
+            { text: "Weekly Review", link: "/templates/weekly-review" },
+          ],
+        },
+      ],
       "/zh-CN/": [
         {
           text: "中文文档",
@@ -41,6 +86,6 @@ export default defineConfig({
         },
       ],
     },
-    socialLinks: [{ icon: "github", link: "https://github.com/tseka-luk/life-strategy-os" }],
+    socialLinks: [{ icon: "github", link: "https://github.com/TsekaLuk/life-strategy-os" }],
   },
 });
