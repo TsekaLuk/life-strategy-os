@@ -1,7 +1,9 @@
 # Life Strategy OS
 
-An open framework for personal strategy, agency, structural positioning, verifiable work, and
-iterative bets in an uncertain age.
+![Life Strategy OS hero cover](./assets/hero-hacker-growth.png)
+
+An open-source operating manual for personal strategy, structural positioning, verifiable work, and
+compounding bets in an uncertain age.
 
 [中文说明](./README.zh-CN.md)
 
@@ -10,11 +12,47 @@ iterative bets in an uncertain age.
 >
 > 拒绝低质量消耗，进入高密度结构洞；用作品替代解释，用信用替代焦虑，用持续押注替代命运感。
 
+## The hook
+
+Most personal-growth advice optimizes motivation. Life Strategy OS optimizes the loop that keeps you
+useful under uncertainty:
+
+```text
+observe change -> model leverage -> choose a position -> make a bet
+-> ship proof -> validate in public -> compound assets -> review reality
+```
+
+It is built for people who want to turn effort into durable assets: builders, students on
+non-standard paths, early founders, AI operators, product people, researchers, mentors, and anyone
+trying to build post-credential credibility through work.
+
+## What changes after 10 minutes?
+
+You should leave this README with three things:
+
+- a sharper vocabulary for reading your current battlefield;
+- one reusable template for your next decision, bet, or weekly review;
+- one scoring model for analyzing public cases without worship or cheap certainty.
+
+This framework improves decision quality; it does not guarantee outcomes.
+
+## The growth loop
+
+Life Strategy OS treats personal strategy like a growth system:
+
+| Growth question              | Strategy translation                             | Repository surface                                      |
+| ---------------------------- | ------------------------------------------------ | ------------------------------------------------------- |
+| Where does signal come from? | Observe era shifts and high-density fields       | [First principles](./docs/zh-CN/01-first-principles.md) |
+| Why would anyone trust you?  | Build work credit instead of explaining yourself | [Core models](./docs/zh-CN/03-core-models.md)           |
+| What loop compounds?         | Ship, validate, retain assets, review            | [Operating system](./docs/zh-CN/02-operating-system.md) |
+| What survives failure?       | Design fallback before the bet starts            | [Fallback design](./docs/zh-CN/06-fallback-design.md)   |
+| How do we avoid mythology?   | Separate facts, interpretation, and inference    | [Case method](./docs/zh-CN/05-case-study-method.md)     |
+
 ## What it is
 
 Life Strategy OS is a GitHub-native knowledge system for thinking about personal strategy. It
-organizes a set of concepts that are often scattered across education, startups, technology,
-management, sociology, public history, and career mentoring:
+organizes concepts that are often scattered across education, startups, technology, management,
+sociology, public history, and career mentoring:
 
 - how to read era-level shifts without turning them into slogans;
 - how to understand education as a signal without making it destiny;
@@ -22,8 +60,6 @@ management, sociology, public history, and career mentoring:
 - how to find structural holes between systems that do not fully understand each other;
 - how to design bets that create reusable assets even when they fail;
 - how to review decisions with evidence instead of mood.
-
-This framework improves decision quality; it does not guarantee outcomes.
 
 ## What it is not
 
@@ -42,7 +78,7 @@ Life Strategy OS is not:
 Life Strategy OS is an educational and reflective framework. It is designed to improve the quality
 of thinking, positioning, action, and review.
 
-## Why this exists
+## Why it exists
 
 Schools often teach people how to solve bounded problems inside existing rules. They rarely teach
 people how to inspect the rules, choose a battlefield, build credible work, enter high-density
@@ -52,7 +88,7 @@ This repository turns those questions into reusable documents, templates, schema
 It is intentionally open to critique because personal strategy becomes more useful when its
 assumptions can be inspected.
 
-## Core idea
+## Core idea in one screen
 
 ```text
 Long-term compounding = direction correctness
@@ -68,7 +104,7 @@ The operating loop is:
 Observe → Model → Position → Bet → Build → Validate → Compound → Review
 ```
 
-## Quick start
+## Quick activation
 
 ```bash
 pnpm install
@@ -78,11 +114,22 @@ pnpm dev
 
 If you want to use the framework before running the docs site:
 
-1. Read [README.zh-CN.md](./README.zh-CN.md) or [docs/en/index.md](./docs/en/index.md).
-2. Read the Chinese core docs in [docs/zh-CN](./docs/zh-CN).
-3. Copy [templates/personal-okr.md](./templates/personal-okr.md) and fill it out.
-4. Record one concrete bet with [templates/bet-log.md](./templates/bet-log.md).
-5. Validate any OSINT case files with `pnpm validate:cases`.
+1. Read the [manifesto](./docs/zh-CN/00-manifesto.md) or the [English entry](./docs/en/index.md).
+2. Fill out [personal-okr.md](./templates/personal-okr.md).
+3. Map one structural hole with [structural-hole-map.md](./templates/structural-hole-map.md).
+4. Record one concrete bet with [bet-log.md](./templates/bet-log.md).
+5. Review it next week with [weekly-review.md](./templates/weekly-review.md).
+
+## Choose your entry point
+
+| If you are trying to...                      | Start here                                              |
+| -------------------------------------------- | ------------------------------------------------------- |
+| stop vague effort and choose a battlefield   | [First principles](./docs/zh-CN/01-first-principles.md) |
+| turn work into visible proof                 | [Core models](./docs/zh-CN/03-core-models.md)           |
+| design a bet without self-destructive all-in | [Bet log](./templates/bet-log.md)                       |
+| make failure leave assets                    | [Fallback design](./docs/zh-CN/06-fallback-design.md)   |
+| study public figures without worship         | [Case study card](./templates/case-study-card.md)       |
+| build a quarterly personal strategy system   | [Personal OKR](./templates/personal-okr.md)             |
 
 ## Repository structure
 
@@ -121,7 +168,7 @@ OS Score = 2E + 3B + 3H + 3A + 3N + 2C + 2I + 2S
 
 The scorecard is heuristic. It is not a moral ranking or scientific measurement.
 
-## Templates
+## Templates as growth artifacts
 
 - [Bet log](./templates/bet-log.md)
 - [Case study card](./templates/case-study-card.md)
@@ -141,8 +188,17 @@ structural influence is not moral endorsement.
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md). Useful contributions improve precision, evidence quality,
-templates, counterexamples, case-study rigor, translations, or tooling.
+This project should improve like an open-source growth system:
+
+- sharpen a concept;
+- add a counterexample;
+- contribute a source-backed case;
+- improve a template;
+- tighten a schema or validation script;
+- translate a useful section.
+
+Start with [CONTRIBUTING.md](./CONTRIBUTING.md). Useful contributions improve precision, evidence
+quality, templates, counterexamples, case-study rigor, translations, or tooling.
 
 ## License
 
