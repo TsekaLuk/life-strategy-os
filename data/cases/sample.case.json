@@ -1,0 +1,42 @@
+{
+  "caseType": "illustrative",
+  "name": "Illustrative Builder A",
+  "domain": "Fictional technology education project",
+  "era": "AI-native knowledge work transition",
+  "mainBet": "Create a public workflow library that helps small teams turn repeated work into reusable tools.",
+  "earlySignal": "Repeated requests from peers for the same workflow explanation.",
+  "educationSignal": "No claim. This sample is fictional and exists only to demonstrate the schema.",
+  "eraBeta": "AI tools reduce the cost of building small, specialized systems.",
+  "structuralHole": "Connects practical operators who know the workflow with software builders who can formalize it.",
+  "artifactCredit": "A versioned public repository, example workflows, and a small validation log.",
+  "organizationLeverage": "A lightweight contributor process and a recurring review rhythm.",
+  "resourceBase": "Part-time runway and reusable project infrastructure.",
+  "iterativeBetting": "If the first workflow fails, the interview notes and templates can become a smaller advisory product.",
+  "narrativeLegitimacy": "Names a specific coordination problem and shows the artifact before making broad claims.",
+  "transferableMechanisms": [
+    "Start from repeated real requests rather than abstract ambition.",
+    "Turn each failed attempt into a reusable template or documented constraint."
+  ],
+  "nonTransferableAdvantages": [
+    "The fictional builder's exact network and timing cannot be copied."
+  ],
+  "ethicalCaveats": "This is a synthetic sample. It makes no claims about a real person and should not be used as evidence.",
+  "scorecard": {
+    "E": 1,
+    "B": 4,
+    "H": 4,
+    "A": 3,
+    "N": 2,
+    "C": 2,
+    "I": 3,
+    "S": 3
+  },
+  "sources": [
+    {
+      "title": "Synthetic schema example for Life Strategy OS",
+      "url": "https://example.com/life-strategy-os-synthetic-sample",
+      "type": "synthetic"
+    }
+  ],
+  "confidence": "low"
+}

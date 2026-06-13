@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tseka-luk/life-strategy-os/schemas/case.schema.json",
+  "title": "Life Strategy OS Case Study",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "domain",
+    "era",
+    "mainBet",
+    "earlySignal",
+    "educationSignal",
+    "eraBeta",
+    "structuralHole",
+    "artifactCredit",
+    "organizationLeverage",
+    "resourceBase",
+    "iterativeBetting",
+    "narrativeLegitimacy",
+    "transferableMechanisms",
+    "nonTransferableAdvantages",
+    "ethicalCaveats",
+    "scorecard",
+    "sources",
+    "confidence"
+  ],
+  "properties": {
+    "caseType": {
+      "type": "string",
+      "enum": ["illustrative", "real"]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "era": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mainBet": {
+      "type": "string",
+      "minLength": 1
+    },
+    "earlySignal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "educationSignal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "eraBeta": {
+      "type": "string",
+      "minLength": 1
+    },
+    "structuralHole": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifactCredit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organizationLeverage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resourceBase": {
+      "type": "string",
+      "minLength": 1
+    },
+    "iterativeBetting": {
+      "type": "string",
+      "minLength": 1
+    },
+    "narrativeLegitimacy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transferableMechanisms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "nonTransferableAdvantages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ethicalCaveats": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scorecard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["E", "B", "H", "A", "N", "C", "I", "S"],
+      "properties": {
+        "E": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "B": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "H": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "A": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "N": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "C": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "I": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "S": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url", "type"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: Theory critique
+description: Challenge a concept, model, weight, or assumption in the framework.
+title: "Theory critique: "
+labels: ["theory", "critique"]
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: Target
+      description: Which model, term, claim, or weight are you challenging?
+    validations:
+      required: true
+  - type: textarea
+    id: critique
+    attributes:
+      label: Critique
+      description: Explain the weakness, counterexample, or missing condition.
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Alternative
+      description: Propose a correction, narrower claim, or testable change.

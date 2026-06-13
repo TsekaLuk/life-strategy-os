@@ -1,0 +1,25 @@
+name: Docs improvement
+description: Suggest clearer wording, missing context, or better structure.
+title: "Docs: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Location
+      description: Which document, section, or phrase should be improved?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Proposed improvement
+      description: What should change, and why?
+    validations:
+      required: true
+  - type: checkboxes
+    id: claims
+    attributes:
+      label: Factual claims
+      options:
+        - label: I included sources for any new factual claims.

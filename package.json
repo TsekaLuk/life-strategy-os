@@ -1,0 +1,43 @@
+{
+  "name": "life-strategy-os",
+  "version": "0.1.0",
+  "description": "An open framework for personal strategy, agency, structural positioning, verifiable work, and iterative bets in an uncertain age.",
+  "type": "module",
+  "license": "MIT AND CC-BY-4.0",
+  "private": false,
+  "keywords": [
+    "personal-strategy",
+    "life-os",
+    "agency",
+    "decision-making",
+    "strategy",
+    "startup",
+    "ai-native",
+    "structural-holes",
+    "okr",
+    "open-framework"
+  ],
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate:cases": "tsx scripts/validate-cases.ts",
+    "generate:case-index": "tsx scripts/generate-case-index.ts",
+    "ci": "pnpm format:check && pnpm typecheck && pnpm test && pnpm validate:cases && pnpm build"
+  },
+  "exports": {
+    ".": "./src/score.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "prettier": "^3.5.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitepress": "^1.6.3",
+    "vitest": "^3.2.4"
+  }
+}

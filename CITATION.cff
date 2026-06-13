@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Life Strategy OS in teaching, writing, or research, please cite it."
+title: "Life Strategy OS"
+abstract:
+  "An open framework for personal strategy, agency, structural positioning, verifiable work, and
+  iterative bets in an uncertain age."
+authors:
+  - family-names: "Luk"
+    given-names: "Tseka"
+license: "MIT AND CC-BY-4.0"
+version: "0.1.0"
+date-released: "2026-06-13"
+repository-code: "https://github.com/tseka-luk/life-strategy-os"
+keywords:
+  - personal strategy
+  - agency
+  - decision-making
+  - structural holes
+  - open framework
